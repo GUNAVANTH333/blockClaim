@@ -1,0 +1,177 @@
+.bc-header {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 0 24px;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+  flex-shrink: 0;
+}
+
+.bc-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.bc-logo-dots {
+  display: grid;
+  grid-template-columns: 9px 9px;
+  grid-template-rows: 9px 9px;
+  gap: 2px;
+}
+
+.bc-logo-dots div {
+  border-radius: 2px;
+}
+
+.bc-logo-text {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+.bc-header-center {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.bc-pill {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: var(--chip-bg);
+  border-radius: 999px;
+  padding: 7px 16px;
+  white-space: nowrap;
+}
+
+.bc-pill-warn {
+  background: #fff1e8;
+  color: #b3560c;
+  gap: 7px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.bc-online {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.bc-pulse-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--emerald);
+  display: inline-block;
+  animation: bcPulse 1.6s ease-in-out infinite;
+}
+
+@keyframes bcPulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(52, 199, 123, 0.5); }
+  50% { box-shadow: 0 0 0 5px rgba(52, 199, 123, 0); }
+}
+
+.bc-pill-divider {
+  width: 1px;
+  height: 16px;
+  background: var(--border-strong);
+}
+
+.bc-claimed-count {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.bc-claimed-count strong {
+  font-weight: 700;
+  color: var(--text);
+}
+
+.bc-user-chip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--chip-bg);
+  border-radius: 999px;
+  padding: 5px 8px 5px 6px;
+  flex-shrink: 0;
+}
+
+.bc-avatar {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.bc-name {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+  max-width: 140px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.bc-name-input {
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+  width: 120px;
+  border: none;
+  outline: none;
+  background: var(--surface);
+  border-radius: 6px;
+  padding: 2px 6px;
+}
+
+.bc-edit-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent;
+  color: var(--text-faint);
+  cursor: pointer;
+  padding: 2px;
+  border-radius: 6px;
+}
+
+.bc-edit-btn:hover {
+  color: var(--text);
+  background: var(--surface);
+}
+
+@media (max-width: 720px) {
+  .bc-header {
+    padding: 0 12px;
+    gap: 8px;
+  }
+  .bc-logo-text {
+    display: none;
+  }
+  .bc-pill {
+    padding: 6px 10px;
+    gap: 10px;
+  }
+  .bc-claimed-count {
+    display: none;
+  }
+  .bc-name {
+    max-width: 72px;
+  }
+}

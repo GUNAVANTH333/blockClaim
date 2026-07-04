@@ -1,0 +1,58 @@
+.bc-app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: var(--surface);
+}
+
+.bc-main {
+  flex: 1;
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  padding: 20px 24px 24px;
+}
+
+.bc-sidebar {
+  width: 320px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.bc-loading-screen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+@media (max-width: 900px) {
+  .bc-main {
+    flex-direction: column;
+    padding: 14px 14px 20px;
+  }
+  .bc-board-card {
+    /* flex:1 sizes along the main axis, which just flipped from row to
+       column here, so it no longer implies "full width" — set it directly. */
+    flex: none;
+    width: 100%;
+  }
+  .bc-sidebar {
+    width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  .bc-sidebar > * {
+    flex: 1 1 260px;
+  }
+}
+
+@media (max-width: 520px) {
+  .bc-sidebar {
+    flex-direction: column;
+  }
+}

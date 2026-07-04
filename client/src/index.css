@@ -1,0 +1,67 @@
+:root {
+  --surface: #ffffff;
+  --surface-sunken: #fafbfc;
+  --border: #eef0f2;
+  --border-strong: #e1e4e8;
+  --chip-bg: #f6f7f9;
+  --highlight-bg: #eaf4ff;
+
+  --text: #1a1d21;
+  --text-secondary: #3a4048;
+  --text-muted: #5a616b;
+  --text-faint: #8a919b;
+
+  --amber: #f5a623;
+  --emerald: #34c77b;
+  --sky: #3b9eff;
+
+  --cell-empty: #f1f3f5;
+  --cell-empty-hover: #e3ecff;
+
+  --tooltip-bg: #1a1d21;
+  --tooltip-text: #ffffff;
+  --toast-bg: #1a1d21;
+  --toast-text: #ffffff;
+
+  --how-blue-bg: #eaf4ff;
+  --how-blue-fg: #3b9eff;
+  --how-amber-bg: #fff1e8;
+  --how-amber-fg: #e8890b;
+  --how-green-bg: #e9f9f1;
+  --how-green-fg: #20a968;
+
+  --shadow-sm: 0 2px 8px rgba(20, 25, 35, 0.03);
+  --shadow-md: 0 3px 10px rgba(20, 25, 35, 0.08);
+  --shadow-lg: 0 6px 20px rgba(20, 25, 35, 0.18);
+
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+body {
+  background: var(--chip-bg);
+  color: var(--text);
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button {
+  font-family: inherit;
+}
+
+svg {
+  display: block;
+}

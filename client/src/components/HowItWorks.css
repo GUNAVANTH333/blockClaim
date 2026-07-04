@@ -1,0 +1,26 @@
+.bc-how-list {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.bc-how-row {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.bc-how-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.bc-how-text {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
